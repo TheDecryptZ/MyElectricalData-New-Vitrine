@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.60.1-prive.1
+
+- Basé sur MyElectricalData 2.60.1 ([2.60.1](https://github.com/MyElectricalData/myelectricaldata_new/releases/tag/2.60.1)). Mise à jour automatique : tous les correctifs s'appliquent.
+
 ## 2.57.1-prive.1
 
 - Basé sur MyElectricalData 2.57.1 ([2.57.1](https://github.com/MyElectricalData/myelectricaldata_new/releases/tag/2.57.1)). Mise à jour automatique : tous les correctifs s'appliquent.
